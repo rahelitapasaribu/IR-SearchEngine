@@ -45,6 +45,7 @@ IR-SearchEngine/
 ├── build_tfidf.py                 # Pembangunan model TF-IDF
 ├── tfidf.py                       # Implementasi TF-IDF
 ├── ranking.py                     # Cosine similarity ranking
+├── test_blocking.py               # Pengujian dictionary biasa dan dictionary blocking
 ├── test_tfidf.py                  # Pengujian dasar TF-IDF
 ├── test_ranking.py                # Pengujian cosine similarity ranking
 ├── test_wildcard.py               # Pengujian wildcard dan VBE
