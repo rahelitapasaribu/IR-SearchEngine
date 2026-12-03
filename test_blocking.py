@@ -8,8 +8,8 @@ from pathlib import Path
 INDEX_DIR = Path("index")
 
 DICTIONARY_PATH = INDEX_DIR / "dictionary.json"
-BLOCKED_DICTIONARY_PATH = INDEX_DIR / "blocked_dictionary1.json"
-BLOCK_INDEX_PATH = INDEX_DIR / "block_index1.json"
+BLOCKED_DICTIONARY_PATH = INDEX_DIR / "blocked_dictionary.json"
+BLOCK_INDEX_PATH = INDEX_DIR / "block_index.json"
 
 BLOCK_PREFIX_LENGTH = 2
 TEST_ITERATIONS = 100
