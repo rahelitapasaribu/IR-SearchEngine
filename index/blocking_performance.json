@@ -1,0 +1,30 @@
+{
+    "configuration": {
+        "prefix_length": 2,
+        "test_iterations": 100,
+        "number_of_test_terms": 105,
+        "random_seed": 42
+    },
+    "without_blocking": {
+        "total_searches": 10500,
+        "successful_searches": 10000,
+        "failed_searches": 500,
+        "average_time_ns": 394.34,
+        "median_time_ns": 300.0,
+        "minimum_time_ns": 200,
+        "maximum_time_ns": 44200
+    },
+    "with_blocking": {
+        "total_searches": 10500,
+        "successful_searches": 10000,
+        "failed_searches": 500,
+        "average_time_ns": 838.13,
+        "median_time_ns": 600.0,
+        "minimum_time_ns": 300,
+        "maximum_time_ns": 300000
+    },
+    "comparison": {
+        "speedup": 0.5,
+        "time_improvement_percent": -100.0
+    }
+}
